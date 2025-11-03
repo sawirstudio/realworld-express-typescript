@@ -8,7 +8,7 @@ import { crc32 } from 'node:zlib'
 import z from 'zod'
 import slugify from '@sindresorhus/slugify'
 const sql = postgres(process.env['DATABASE_URL'] as string, {
-    debug: console.log
+    // debug: console.log
 })
 const app: Express = express()
 app.use(cors())

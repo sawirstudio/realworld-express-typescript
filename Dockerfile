@@ -28,7 +28,7 @@ COPY --from=build --chown=node:node /app/dist ./dist
 # Use the node user from the image
 USER node
 
-EXPOSE 3000
+EXPOSE 8000
 
 # Start the server
 CMD ["node", "dist/index.js"]
